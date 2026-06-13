@@ -1,1 +1,1 @@
-# temporary
+body{margin:0;background:#000;color:#fff;font-family:Arial} .hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle,#234,#000);}
